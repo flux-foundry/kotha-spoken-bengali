@@ -2,7 +2,7 @@
 
 I made this app for myself. I am Bengali and I can speak Bengali conversationally, but I kept getting stuck on specific words mid-sentence and slipping into Hindi. I also do not read Bengali script yet, so most regular language apps did not really fit what I needed.
 
-At first I just wanted to build a simple little app to practice the words I kept forgetting. As I kept working on it, I got into making it actually fun and addictive to come back to every day, with proper voice checking, a Reels-style feed, and a full system around it. If anyone else deals with the same thing, feel free to use it.
+At first I just wanted to build a simple little app to discover and practice everyday words. But As I kept working on it, I got into making it actually fun and addictive to come back to every day, with proper voice checking, a Reels-style feed, and a full system around it. If anyone else deals with the same thing, feel free to use it.
 
 ## What is in the app
 
