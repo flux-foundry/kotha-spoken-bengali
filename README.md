@@ -1,8 +1,8 @@
 # Kotha (কথা)
 
-I made this app for myself. I am Bengali and I can speak Bengali conversationally, but I kept getting stuck on specific words mid-sentence and slipping into Hindi. I also do not read Bengali script yet, so most regular language apps did not really fit what I needed.
+I made this app for myself, and for anyone else who speaks Bengali somewhat conversationally but wants to build up their everyday vocabulary. When you are not in an environment where speaking Bengali is required, it is easy to miss common words, get stuck mid-sentence, and slip into Hindi. And if you cannot read Bengali script yet, regular language apps rarely fit what you need (not to mention reading Bengali in English letters ≠ how it is actually spoken).
 
-At first I just wanted to build a simple little app to practice the words I kept forgetting. As I kept working on it, I got into making it actually fun and addictive to come back to every day, with proper voice checking, a Reels-style feed, and a full system around it. If anyone else deals with the same thing, feel free to use it.
+At first, I just wanted to build a simple tool to discover, relearn, and practice everyday words. As I kept working on it, I got into making it genuinely fun and addictive to come back to every day, with proper voice checking, a Reels-style feed, and a full progression system around it. If you deal with the same thing, feel free to use it.
 
 ## What is in the app
 
@@ -14,5 +14,5 @@ At first I just wanted to build a simple little app to practice the words I kept
 ## How to use it on your phone
 
 1. Open the live GitHub Pages link in Chrome (Android) or Safari (iPhone).
-2. Tap **Install app** in Chrome or **Share -> Add to Home Screen** in Safari.
+2. Tap the three-dot menu -> Add to Home screen (or Install app) in Chrome, or Share -> Add to Home Screen in Safari.
 3. Allow microphone access when prompted so speech verification and Voice Mode work properly.
