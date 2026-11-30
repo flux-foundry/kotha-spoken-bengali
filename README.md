@@ -8,8 +8,8 @@ At first, I just wanted to build a simple tool to discover, relearn, and practic
 
 - **Words:** Vertical swipeable cards for everyday and casual spoken Bengali, paired with the Hindi words people usually slip into. It pulls a fresh rotating set each day from a 70-word bank and grows gradually as your streak goes up, plus you can add your own stuck words.
 - **Letters:** Vowels, consonants, and common syllables. You can tap the letter or the example word to hear it, and speak either one out loud to start picking up the script naturally.
-- **Riya:** A friend who is also trying to speak only Bengali with you, and slips into Hindi sometimes so you can catch and correct her. Comes with four branching conversations in both Text Chat and a hands-free Voice Mode.
-- **Tiers:** A daily streak that only counts active speaking time and verified words, moving up through five tiers.
+- **Riya:** A friend who is also trying to speak only Bengali with you, and slips into Hindi sometimes so you can catch and correct her. Currently has four episodes where her replies change based on what you pick, in both Text Chat and hands-free Voice Mode.
+- **Tiers:** A daily streak that moves you up through five tiers. The timer only counts while you're actively listening or speaking (idling pauses it), alongside a daily verified-word goal that scales with your streak.
 
 ## How to use it on your phone
 
